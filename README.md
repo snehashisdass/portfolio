@@ -5,7 +5,7 @@ This site showcases my skills, projects, education, certifications, and contact 
 
 ## 🚀 Live Demo
 
-[View Portfolio on GitHub Pages](https://snehashis842.github.io/portfolio/)
+[View Portfolio on GitHub Pages](https://snehashisdass.github.io/portfolio/)
 
 ---
 
@@ -78,9 +78,9 @@ portfolio/
 
 ## 📬 Contact
 
-- 📧 [dassnehashis2001@gmail.com](mailto:dassnehashis2001@gmail.com)
+- 📧 [dassnehashis2001@gmail.com](mailto:dasssnehashis@gmail.com)
 - 💼 [LinkedIn](https://www.linkedin.com/in/snehashisdas-/)
-- 🐙 [GitHub](https://github.com/snehashis842)
+- 🐙 [GitHub](https://github.com/snehashisdass)
 
 ---
 
